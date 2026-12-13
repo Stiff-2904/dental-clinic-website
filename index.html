@@ -1,0 +1,231 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <title>Fonseca Dental | Propuesta Web</title>
+
+    <meta
+      name="description"
+      content="Propuesta de diseño web odontológico en Pérez Zeledón, Costa Rica."
+    />
+
+    <meta name="robots" content="noindex, nofollow" />
+
+    <link rel="stylesheet" href="style.css" />
+  </head>
+
+  <body>
+    <div class="demo-banner">Propuesta de diseño web · Sitio no oficial</div>
+
+    <header class="header tech-header">
+      <a href="#inicio" class="logo"> FONSECA<span>DENTAL</span> </a>
+
+      <button
+        class="menu-toggle"
+        id="menu-toggle"
+        aria-label="Abrir menú"
+        aria-controls="nav"
+        aria-expanded="false"
+      >
+        ☰
+      </button>
+
+      <nav class="nav" id="nav">
+        <a href="#inicio">Inicio</a>
+        <a href="#servicios">Servicios</a>
+        <a href="#nosotros">Nosotros</a>
+        <a href="#contacto">Contacto</a>
+
+        <a href="#contacto" class="tech-btn"> Agendar cita ↗ </a>
+      </nav>
+    </header>
+
+    <main>
+      <section class="tech-hero" id="inicio">
+        <div class="tech-grid"></div>
+        <div class="tech-glow"></div>
+
+        <div class="tech-content">
+          <div class="tech-eyebrow">
+            <span class="status-dot"></span>
+            ODONTOLOGÍA INTEGRAL
+          </div>
+
+          <h1>El futuro comienza con tu <span>sonrisa.</span></h1>
+
+          <p>
+            Una nueva experiencia en salud y bienestar dental. Descubre una
+            forma diferente de cuidar tu sonrisa.
+          </p>
+
+          <div class="tech-actions">
+            <a href="#contacto" class="tech-btn"> Agendar cita ↗ </a>
+
+            <a href="#servicios" class="tech-outline"> Explorar servicios </a>
+          </div>
+
+          <div class="tech-location">
+            <span></span>
+            Pérez Zeledón, Costa Rica
+          </div>
+        </div>
+
+        <div class="tech-visual" aria-hidden="true">
+          <div class="orbit orbit-one"></div>
+          <div class="orbit orbit-two"></div>
+          <div class="orbit orbit-three"></div>
+
+          <svg class="digital-tooth" viewBox="0 0 200 240">
+            <defs>
+              <linearGradient
+                id="toothGradient"
+                x1="0%"
+                y1="0%"
+                x2="100%"
+                y2="100%"
+              >
+                <stop offset="0%" stop-color="#FFFFFF" />
+                <stop offset="50%" stop-color="#B5E5E8" />
+                <stop offset="100%" stop-color="#337C89" />
+              </linearGradient>
+            </defs>
+
+            <path
+              d="M100 48
+                C55 15 13 45 25 88
+                C32 110 42 130 47 168
+                C54 215 75 235 85 179
+                C93 137 107 137 115 179
+                C125 235 146 215 153 168
+                C158 130 168 110 175 88
+                C187 45 145 15 100 48Z"
+              fill="url(#toothGradient)"
+              stroke="#D8FFFF"
+              stroke-width="2"
+            />
+          </svg>
+
+          <div class="scan-line"></div>
+
+          <div class="floating-label label-one">
+            <small>01 / DENTAL</small>
+            Bienestar
+          </div>
+
+          <div class="floating-label label-two">
+            <small>02 / CARE</small>
+            Salud dental
+          </div>
+        </div>
+      </section>
+
+      <div class="tech-values">
+        <div>01 <span>Confianza</span></div>
+        <div>02 <span>Bienestar</span></div>
+        <div>03 <span>Precisión</span></div>
+      </div>
+
+      <section class="section" id="servicios">
+        <div class="section-heading">
+          <span class="eyebrow">SALUD Y BIENESTAR</span>
+
+          <h2>Nuestros servicios</h2>
+
+          <p>
+            Ejemplos de servicios odontológicos. Sujetos a confirmación por la
+            clínica.
+          </p>
+        </div>
+
+        <div class="services-grid">
+          <article class="service-card">
+            <div class="service-icon">01</div>
+
+            <h3>Odontología general</h3>
+
+            <p>Evaluación y cuidado integral de la salud bucodental.</p>
+
+            <a href="#contacto">Consultar →</a>
+          </article>
+
+          <article class="service-card">
+            <div class="service-icon">02</div>
+
+            <h3>Limpieza dental</h3>
+
+            <p>
+              Cuidado preventivo e higiene para mantener una sonrisa saludable.
+            </p>
+
+            <a href="#contacto">Consultar →</a>
+          </article>
+
+          <article class="service-card">
+            <div class="service-icon">03</div>
+
+            <h3>Estética dental</h3>
+
+            <p>Opciones de atención enfocadas en la estética de la sonrisa.</p>
+
+            <a href="#contacto">Consultar →</a>
+          </article>
+        </div>
+      </section>
+
+      <section class="about" id="nosotros">
+        <span class="eyebrow">SOBRE NOSOTROS</span>
+
+        <h2>Una sonrisa saludable comienza con el cuidado.</h2>
+
+        <p>
+          Conoce un concepto de atención odontológica centrado en el bienestar,
+          la prevención y el cuidado de la salud bucodental.
+        </p>
+
+        <a href="#contacto" class="btn"> Más información </a>
+      </section>
+
+      <section class="section contact" id="contacto">
+        <span class="eyebrow">ESTAMOS PARA ATENDERTE</span>
+
+        <h2>Agenda tu próxima cita</h2>
+
+        <p>Pérez Zeledón, San José, Costa Rica.</p>
+
+        <button class="btn" data-whatsapp>Contactar por WhatsApp</button>
+      </section>
+    </main>
+
+    <footer>
+      <h3>FONSECA DENTAL</h3>
+
+      <p>Propuesta de diseño web no oficial.</p>
+
+      <p>
+        &copy; <span id="year"></span>
+        · Proyecto de demostración.
+      </p>
+    </footer>
+
+    <button class="whatsapp" data-whatsapp aria-label="Contactar por WhatsApp">
+      WhatsApp
+    </button>
+
+    <dialog id="demo-dialog">
+      <h2>Contacto por WhatsApp</h2>
+
+      <p>
+        Esta función se habilitará cuando la clínica autorice y confirme su
+        número de contacto.
+      </p>
+
+      <form method="dialog">
+        <button class="btn">Entendido</button>
+      </form>
+    </dialog>
+
+    <script src="script.js"></script>
+  </body>
+</html>
