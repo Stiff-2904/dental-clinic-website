@@ -1,7 +1,3 @@
-// =========================
-// MENÚ PARA CELULARES
-// =========================
-
 const menuToggle = document.getElementById("menu-toggle");
 const nav = document.getElementById("nav");
 
@@ -50,9 +46,4 @@ document.querySelectorAll("[data-whatsapp]").forEach((button) => {
     window.open(url, "_blank", "noopener,noreferrer");
   });
 });
-
-// =========================
-// AÑO AUTOMÁTICO
-// =========================
-
 document.getElementById("year").textContent = new Date().getFullYear();
