@@ -42,7 +42,9 @@ in Visual Studio Code.
 
 ## Live Demo
 
-Coming soon.
+[View Live Website](https://dental-clinic-website.stiffdev.workers.dev/)
+
+Deployed using Cloudflare Workers.
 
 ## Project Status
 
